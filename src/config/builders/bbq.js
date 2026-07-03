@@ -1,0 +1,116 @@
+// BBQ builder — smoked tri-tip / Santa Maria-style language, staffed outdoor service.
+export default {
+  id: "bbq",
+  name: "BBQ Menu Builder",
+  heading: "Load the grill. Build your BBQ menu.",
+  intro:
+    "Pick your service style, meats off the grill, sauce board, and sides. We cook on site where the venue allows it, and every menu comes staffed — you host, we run the line.",
+  guestDefault: 75,
+  estimateMode: "starting",
+  estimateDisclaimer:
+    "Starting estimate for planning — final pricing depends on site setup, service length, and menu. We confirm everything before you book.",
+  packages: [
+    {
+      id: "backyard",
+      name: "Backyard BBQ Buffet",
+      price: 26,
+      minimum: 30,
+      note: "The crowd-pleaser: two smoked meats, three sides, rolls, and sauce board, served from a staffed buffet line.",
+    },
+    {
+      id: "tri-tip",
+      name: "Santa Maria Tri-Tip Package",
+      price: 32,
+      minimum: 40,
+      note: "Smoked tri-tip carved on site with red pepper chimichurri, grilled sides, and that oak-and-smoke NorCal flavor.",
+    },
+    {
+      id: "full-service",
+      name: "Smoked & Staffed Full Service",
+      price: 38,
+      minimum: 50,
+      note: "On-site grill, slider boards during cocktail hour, carved mains for dinner, and full buffet staffing.",
+    },
+    {
+      id: "corporate",
+      name: "Company & Community BBQ",
+      price: 24,
+      minimum: 40,
+      note: "Fast-moving lines for staff appreciation days, fundraisers, and community events. Big flavor, tight schedule.",
+    },
+  ],
+  sections: [
+    {
+      id: "grill",
+      title: "From the Grill & Smoker",
+      limit: 3,
+      items: [
+        "Smoked tri-tip with red pepper chimichurri",
+        "BBQ pork ribs",
+        "Herb-roasted chicken with lemon-garlic jus",
+        "Garlic herb chicken thighs",
+        "Grilled sausages on brioche buns",
+        "Tri-tip sliders with chimichurri",
+        "Grilled portobello steaks",
+      ],
+    },
+    {
+      id: "sauces",
+      title: "Sauce Board",
+      limit: 3,
+      items: [
+        "Red pepper chimichurri",
+        "House BBQ sauce",
+        "Carolina-style mustard sauce",
+        "Lemon-garlic jus",
+        "Smoky aioli",
+        "Pickles and pickled onions",
+      ],
+    },
+    {
+      id: "sides",
+      title: "Sides & Salads",
+      limit: 4,
+      items: [
+        "Warm German potato salad",
+        "Grilled corn salad",
+        "Strawberry salad",
+        "Watermelon and feta salad",
+        "Borracho beans",
+        "Classic coleslaw",
+        "Artisan rolls with butter",
+      ],
+    },
+    {
+      id: "service",
+      title: "Service Style",
+      limit: 2,
+      items: [
+        "On-site grilling",
+        "Staffed buffet line",
+        "Slider boards for cocktail hour",
+        "Drop-off trays",
+      ],
+    },
+  ],
+  addOnPrice: 0,
+  dietaryOptions: [
+    "Vegetarian mains",
+    "Gluten-conscious setup",
+    "Dairy-free sides",
+    "Kid-friendly plates",
+  ],
+  notesPlaceholder: "Park pavilion with power, guests arrive at noon, need service through 2pm.",
+  defaults: {
+    packageId: "tri-tip",
+    eventType: "Private party",
+    selected: {
+      grill: ["Smoked tri-tip with red pepper chimichurri", "Garlic herb chicken thighs"],
+      sauces: ["Red pepper chimichurri", "House BBQ sauce"],
+      sides: ["Warm German potato salad", "Grilled corn salad"],
+      service: ["On-site grilling", "Staffed buffet line"],
+    },
+    dietary: [],
+  },
+  submitLabel: "Get My BBQ Quote",
+};

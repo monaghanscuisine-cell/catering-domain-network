@@ -1,0 +1,291 @@
+/* ============================================================
+   Ten visual directions, one layout system. Each theme sets the
+   full custom-property palette consumed by base.css.
+   ============================================================ */
+
+.site-shell {
+  /* Fallback palette (matches theme-mc) so nothing renders unstyled. */
+  --bg: #faf6ef;
+  --bg-soft: #f1ead9;
+  --card: #ffffff;
+  --ink: #1d2a22;
+  --ink-soft: #55645a;
+  --accent: #173327;
+  --accent-ink: #f6efe0;
+  --accent-soft: #e4ecdf;
+  --accent-bright: #cdaf6e;
+  --line: #e5ddcb;
+  --line-strong: #cfc4ab;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --radius: 12px;
+  --radius-sm: 10px;
+  --radius-lg: 18px;
+  --mark-radius: 12px;
+  --shadow: 0 14px 34px rgba(23, 51, 39, 0.18);
+  --shadow-soft: 0 6px 18px rgba(23, 51, 39, 0.07);
+  --band-strong: var(--accent);
+  --band-strong-ink: var(--accent-ink);
+  --error: #b3261e;
+}
+
+/* 1 · MC Catering — cream & evergreen, refined brand hub */
+.theme-mc {
+  --accent: #173327;
+  --accent-ink: #f6efe0;
+  --band-bg: #173327;
+  --band-ink: #f0ead9;
+}
+
+/* 2 · Catering Chico — warm sand & terracotta, rounded and friendly */
+.theme-chico {
+  --bg: #faf3e8;
+  --bg-soft: #f3e7d3;
+  --card: #fffdf8;
+  --ink: #33241a;
+  --ink-soft: #6f5b4a;
+  --accent: #b4552d;
+  --accent-ink: #fff4e9;
+  --accent-soft: #f6ddcb;
+  --accent-bright: #ffcf9e;
+  --line: #ecdfc9;
+  --line-strong: #d8c4a6;
+  --font-display: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", sans-serif;
+  --display-tracking: -0.02em;
+  --radius: 999px;
+  --radius-sm: 12px;
+  --radius-lg: 22px;
+  --mark-radius: 50%;
+  --shadow: 0 14px 30px rgba(180, 85, 45, 0.24);
+  --shadow-soft: 0 6px 16px rgba(51, 36, 26, 0.08);
+  --hero-scrim: linear-gradient(to top, rgba(46, 24, 12, 0.85) 10%, rgba(46, 24, 12, 0.35) 60%, rgba(46, 24, 12, 0.2));
+  --band-bg: #b4552d;
+  --band-ink: #fff4e9;
+}
+
+/* 3 · Chico Wedding — ivory & rose, sharp editorial serif */
+.theme-chico-wedding {
+  --bg: #fbf7f4;
+  --bg-soft: #f4ebe6;
+  --card: #ffffff;
+  --ink: #33272a;
+  --ink-soft: #746166;
+  --accent: #a3565e;
+  --accent-ink: #fdf3f1;
+  --accent-soft: #f2e0de;
+  --accent-bright: #e8b9b4;
+  --line: #ecdfda;
+  --line-strong: #d9c4bd;
+  --font-display: Didot, "Bodoni MT", "Playfair Display", Georgia, serif;
+  --display-tracking: 0.005em;
+  --radius: 4px;
+  --radius-sm: 4px;
+  --radius-lg: 6px;
+  --mark-radius: 50%;
+  --shadow: 0 16px 36px rgba(163, 86, 94, 0.16);
+  --shadow-soft: 0 6px 16px rgba(51, 39, 42, 0.06);
+  --band-bg: #f4ebe6;
+  --band-ink: #33272a;
+}
+
+/* 4 · Chico Taco — cream, chili & marigold, chunky and playful */
+.theme-chico-taco {
+  --bg: #fffbe8;
+  --bg-soft: #fdf2cf;
+  --card: #ffffff;
+  --ink: #2d1e12;
+  --ink-soft: #6c563e;
+  --accent: #c8341f;
+  --accent-ink: #fff6e3;
+  --accent-soft: #fbe4cf;
+  --accent-bright: #ffd9a8;
+  --line: #f2e5c2;
+  --line-strong: #ddc794;
+  --font-display: Futura, "Trebuchet MS", "Segoe UI", sans-serif;
+  --display-tracking: -0.015em;
+  --radius: 16px;
+  --radius-sm: 12px;
+  --radius-lg: 26px;
+  --mark-radius: 30% 70% 60% 40% / 50%;
+  --shadow: 0 14px 30px rgba(200, 52, 31, 0.25);
+  --shadow-soft: 0 6px 14px rgba(45, 30, 18, 0.08);
+  --band-strong: #f2a516;
+  --band-strong-ink: #2d1e12;
+  --band-bg: #2d1e12;
+  --band-ink: #fdf2cf;
+}
+
+/* 5 · Redding Wedding — sage & antique gold, calm and organized */
+.theme-redding-wedding {
+  --bg: #f4f5ef;
+  --bg-soft: #e9ecdf;
+  --card: #ffffff;
+  --ink: #2b3026;
+  --ink-soft: #5f6858;
+  --accent: #5c6b4f;
+  --accent-ink: #f4f6ec;
+  --accent-soft: #e3e9d6;
+  --accent-bright: #cdb87e;
+  --line: #dee2d1;
+  --line-strong: #c3cab2;
+  --font-display: "Palatino Linotype", Palatino, "Iowan Old Style", Georgia, serif;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 14px;
+  --mark-radius: 12px;
+  --shadow: 0 14px 32px rgba(92, 107, 79, 0.2);
+  --shadow-soft: 0 6px 16px rgba(43, 48, 38, 0.07);
+  --band-bg: #3f4a36;
+  --band-ink: #edefe3;
+  --band-strong: #b08d3e;
+  --band-strong-ink: #241d0d;
+}
+
+/* 6 · Redding Taco — midnight & marigold, dark street-food energy */
+.theme-redding-taco {
+  --bg: #14212b;
+  --bg-soft: #1b2b38;
+  --card: #20323f;
+  --ink: #f2ede4;
+  --ink-soft: #aebbc4;
+  --accent: #ffb63d;
+  --accent-ink: #241a05;
+  --accent-soft: #3a3524;
+  --accent-bright: #ffd27d;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --font-display: Futura, "Gill Sans", "Trebuchet MS", sans-serif;
+  --display-tracking: -0.01em;
+  --radius: 10px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --mark-radius: 10px;
+  --shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.3);
+  --band-bg: #0f1922;
+  --band-ink: #e9e2d4;
+  --band-strong: #ffb63d;
+  --band-strong-ink: #241a05;
+  --footer-bg: #0f1922;
+  --error: #ff8d80;
+}
+
+/* 7 · Shasta BBQ — smoke, char & ember, slab type */
+.theme-bbq {
+  --bg: #f3efe9;
+  --bg-soft: #eae3d7;
+  --card: #fffdf9;
+  --ink: #221d19;
+  --ink-soft: #5d554c;
+  --accent: #8a3b1d;
+  --accent-ink: #fdf1e7;
+  --accent-soft: #f0dccd;
+  --accent-bright: #ffb377;
+  --line: #e2d8c8;
+  --line-strong: #c8b9a2;
+  --font-display: Rockwell, "Roboto Slab", "Courier New", Georgia, serif;
+  --display-tracking: -0.005em;
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-lg: 10px;
+  --mark-radius: 8px;
+  --shadow: 0 14px 32px rgba(34, 29, 25, 0.28);
+  --shadow-soft: 0 6px 16px rgba(34, 29, 25, 0.09);
+  --hero-scrim: linear-gradient(to top, rgba(20, 14, 10, 0.88) 12%, rgba(20, 14, 10, 0.45) 55%, rgba(20, 14, 10, 0.3));
+  --band-bg: #221d19;
+  --band-ink: #ece4d6;
+}
+
+/* 8 · Redding Brazilian — deep green & gold, premium churrasco */
+.theme-brazilian {
+  --bg: #f7f5ee;
+  --bg-soft: #edebde;
+  --card: #ffffff;
+  --ink: #14281f;
+  --ink-soft: #4e5f52;
+  --accent: #0e3b2e;
+  --accent-ink: #f3ecd7;
+  --accent-soft: #dfe8dd;
+  --accent-bright: #d9a441;
+  --line: #e2ded0;
+  --line-strong: #c6c2ac;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --display-tracking: 0.002em;
+  --radius: 10px;
+  --radius-sm: 8px;
+  --radius-lg: 14px;
+  --mark-radius: 50%;
+  --shadow: 0 16px 34px rgba(14, 59, 46, 0.24);
+  --shadow-soft: 0 6px 16px rgba(20, 40, 31, 0.07);
+  --band-bg: #0e3b2e;
+  --band-ink: #ede5cd;
+}
+
+.theme-brazilian .hero-frame .hero-media::before {
+  border-color: var(--accent-bright);
+}
+
+.theme-brazilian .overline {
+  color: #a5762a;
+}
+
+/* 9 · Shasta Event — cool slate & copper, operations-professional */
+.theme-shasta-event {
+  --bg: #f1f4f6;
+  --bg-soft: #e5eaee;
+  --card: #ffffff;
+  --ink: #1f2a33;
+  --ink-soft: #5a6873;
+  --accent: #b26a3b;
+  --accent-ink: #fdf4ec;
+  --accent-soft: #f1e1d3;
+  --accent-bright: #e8b088;
+  --line: #dde3e8;
+  --line-strong: #bfcad2;
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --display-tracking: -0.025em;
+  --radius: 10px;
+  --radius-sm: 8px;
+  --radius-lg: 12px;
+  --mark-radius: 8px;
+  --shadow: 0 14px 30px rgba(31, 42, 51, 0.2);
+  --shadow-soft: 0 6px 14px rgba(31, 42, 51, 0.07);
+  --band-bg: #1f2a33;
+  --band-ink: #e8edf1;
+  --band-strong: #1f2a33;
+  --band-strong-ink: #e8edf1;
+}
+
+.theme-shasta-event h1,
+.theme-shasta-event h2 {
+  font-weight: 800;
+}
+
+/* 10 · Shasta Mobile Bar — dark plum & champagne, nightlife elegant */
+.theme-mobile-bar {
+  --bg: #241a2b;
+  --bg-soft: #2d2135;
+  --card: #332643;
+  --ink: #f0e8ee;
+  --ink-soft: #c0b3c4;
+  --accent: #e8c98f;
+  --accent-ink: #2a1e30;
+  --accent-soft: #3d3046;
+  --accent-bright: #f6e3ae;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --font-display: Didot, "Bodoni MT", "Playfair Display", Georgia, serif;
+  --display-tracking: 0.01em;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 20px;
+  --mark-radius: 50%;
+  --shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+  --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.32);
+  --band-bg: #1d1424;
+  --band-ink: #e9ddeb;
+  --band-strong: #e8c98f;
+  --band-strong-ink: #2a1e30;
+  --footer-bg: #1d1424;
+  --error: #ff9d92;
+}

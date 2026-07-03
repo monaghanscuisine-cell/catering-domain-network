@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Illustrated agua fresca and citrus drink station">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#31213a"/>
+      <stop offset="1" stop-color="#22162a"/>
+    </linearGradient>
+    <linearGradient id="agua1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e98f9c"/>
+      <stop offset="1" stop-color="#c05a72"/>
+    </linearGradient>
+    <linearGradient id="agua2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d08a"/>
+      <stop offset="1" stop-color="#6da65e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="640" fill="url(#bg3)"/>
+  <circle cx="480" cy="140" r="140" fill="#e8c98f" opacity="0.07"/>
+  <g>
+    <rect x="120" y="430" width="360" height="26" rx="8" fill="#e8c98f"/>
+    <rect x="132" y="456" width="336" height="110" rx="10" fill="#3d2a47"/>
+  </g>
+  <g>
+    <path d="M170 250 L250 250 L242 430 L178 430 Z" fill="url(#agua1)" stroke="#efe0e4" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="182" y="226" width="56" height="24" rx="6" fill="none" stroke="#efe0e4" stroke-width="5"/>
+    <circle cx="210" cy="300" r="12" fill="#f6e3ae" opacity="0.7"/>
+    <circle cx="226" cy="350" r="9" fill="#f6e3ae" opacity="0.5"/>
+  </g>
+  <g>
+    <path d="M330 250 L410 250 L402 430 L338 430 Z" fill="url(#agua2)" stroke="#efe0e4" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="342" y="226" width="56" height="24" rx="6" fill="none" stroke="#efe0e4" stroke-width="5"/>
+    <circle cx="370" cy="310" r="11" fill="#f2f7e8" opacity="0.6"/>
+    <circle cx="352" cy="360" r="8" fill="#f2f7e8" opacity="0.5"/>
+  </g>
+  <g>
+    <circle cx="470" cy="400" r="30" fill="#f2a516"/>
+    <circle cx="470" cy="400" r="22" fill="#f6c65b"/>
+    <g stroke="#f2a516" stroke-width="3">
+      <line x1="470" y1="380" x2="470" y2="420"/>
+      <line x1="450" y1="400" x2="490" y2="400"/>
+      <line x1="456" y1="386" x2="484" y2="414"/>
+      <line x1="484" y1="386" x2="456" y2="414"/>
+    </g>
+    <circle cx="508" cy="416" r="16" fill="#a4c26b"/>
+    <circle cx="508" cy="416" r="10" fill="#c4d98d"/>
+  </g>
+</svg>

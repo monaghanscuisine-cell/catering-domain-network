@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Illustrated champagne toast with two raised flutes">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c1e33"/>
+      <stop offset="1" stop-color="#1d1424"/>
+    </linearGradient>
+    <linearGradient id="fizz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e3ae"/>
+      <stop offset="1" stop-color="#dfb56f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="640" fill="url(#bg2)"/>
+  <circle cx="300" cy="180" r="150" fill="#e8c98f" opacity="0.07"/>
+  <g transform="rotate(-12 220 320)">
+    <path d="M196 200 C196 190 204 184 220 184 C236 184 244 190 244 200 L240 300 C239 322 230 332 220 332 C210 332 201 322 200 300 Z" fill="url(#fizz)" stroke="#efe0e4" stroke-width="5"/>
+    <rect x="216" y="332" width="8" height="80" fill="#efe0e4"/>
+    <rect x="192" y="412" width="56" height="9" rx="4.5" fill="#efe0e4"/>
+  </g>
+  <g transform="rotate(12 380 320)">
+    <path d="M356 200 C356 190 364 184 380 184 C396 184 404 190 404 200 L400 300 C399 322 390 332 380 332 C370 332 361 322 360 300 Z" fill="url(#fizz)" stroke="#efe0e4" stroke-width="5"/>
+    <rect x="376" y="332" width="8" height="80" fill="#efe0e4"/>
+    <rect x="352" y="412" width="56" height="9" rx="4.5" fill="#efe0e4"/>
+  </g>
+  <g fill="#f6e3ae" opacity="0.85">
+    <circle cx="300" cy="150" r="5"/>
+    <circle cx="272" cy="120" r="4"/>
+    <circle cx="330" cy="112" r="6"/>
+    <circle cx="300" cy="86" r="4"/>
+    <circle cx="258" cy="88" r="3"/>
+    <circle cx="344" cy="76" r="3.5"/>
+  </g>
+  <g stroke="#e8c98f" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <line x1="300" y1="480" x2="300" y2="500"/>
+    <line x1="260" y1="486" x2="268" y2="504"/>
+    <line x1="340" y1="486" x2="332" y2="504"/>
+  </g>
+</svg>
