@@ -10,7 +10,7 @@
     "build:site": "node scripts/build-sites.mjs --site",
     "build:pages": "node scripts/build-sites.mjs --github-pages",
     "preview": "vite preview",
-    "test": "node --test \"tests/*.test.mjs\"",
+    "test": "node --test tests/*.test.mjs",
     "smoke": "node scripts/smoke-check.mjs",
     "check:secrets": "node scripts/check-secrets.mjs",
     "verify": "npm run test && npm run check:secrets && npm run build && npm run smoke"
