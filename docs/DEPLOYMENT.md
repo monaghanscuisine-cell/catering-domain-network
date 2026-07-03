@@ -24,6 +24,28 @@ Pushing to the default branch redeploys all ten projects automatically.
 
 `npm run build:site` already writes a `CNAME` file and a `404.html` SPA fallback, so each site folder can be published to a `gh-pages`-style branch of its own repo, with the custom domain configured in repo settings. This works but means ten repos or ten branches — the one-repo/ten-host-projects model above is less maintenance.
 
+## GitHub Pages Actions preview
+
+This repo also includes `.github/workflows/github-pages.yml` for the GitHub Pages setting **Source: GitHub Actions**.
+
+On every push to `main`, the workflow:
+
+1. installs dependencies
+2. runs tests
+3. runs the secret scan
+4. builds a GitHub Pages preview with `npm run build:pages`
+5. deploys `dist/` to Pages
+
+The GitHub Pages preview publishes a root index page that links to all ten builds under subpaths:
+
+```text
+https://<account>.github.io/catering-domain-network/
+https://<account>.github.io/catering-domain-network/mc-catering/
+https://<account>.github.io/catering-domain-network/shasta-bbq/
+```
+
+Use this as a preview/demo surface. For production SEO and exact-match domains, still create one host project per domain with `npm run build:site` and `SITE_ID=<site id>`.
+
 ## Single-deploy fallback (quick start)
 
 The app also resolves the site at runtime from the hostname (`www.` is stripped). If you point several domains at **one** deployment of the full `npm run build` output, visitors will see the right site — but the static HTML metadata will be whichever folder you served, so treat this only as a stopgap, not the SEO configuration.

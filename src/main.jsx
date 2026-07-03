@@ -2,7 +2,7 @@ import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import App from "./App.jsx";
-import { BUILD_SITE_ID } from "./lib/env.js";
+import { BUILD_SITE_ID, getBasePath } from "./lib/env.js";
 import { getSite, resolveSiteId } from "./config/sites/index.js";
 import "./styles/base.css";
 import "./styles/themes.css";
@@ -15,9 +15,10 @@ const siteId = resolveSiteId({
 
 const site = getSite(siteId);
 const container = document.getElementById("root");
+const basename = getBasePath() || "/";
 const app = (
   <StrictMode>
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter basename={basename} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <App site={site} />
     </BrowserRouter>
   </StrictMode>

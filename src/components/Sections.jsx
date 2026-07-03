@@ -1,6 +1,7 @@
 import { ArrowRight, ClipboardList, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getBuilder } from "../config/builders/index.js";
+import { assetPath } from "../lib/env.js";
 import { useSite } from "../site-context.jsx";
 import { Icon } from "./icons.jsx";
 
@@ -81,7 +82,7 @@ export function FeatureSplit() {
     <section className="split-section section-pad">
       <div className="image-stack">
         {feature.images.map((image) => (
-          <img key={image.src} src={image.src} alt={image.alt} loading="lazy" />
+          <img key={image.src} src={assetPath(image.src)} alt={image.alt} loading="lazy" />
         ))}
       </div>
       <div className="content-column">
@@ -109,7 +110,7 @@ export function Gallery() {
       <div className="photo-library-grid">
         {site.gallery.map((photo, index) => (
           <figure className={index === 0 ? "feature" : ""} key={photo.src}>
-            <img src={photo.src} alt={photo.alt} loading="lazy" />
+            <img src={assetPath(photo.src)} alt={photo.alt} loading="lazy" />
             {photo.caption ? <figcaption>{photo.caption}</figcaption> : null}
           </figure>
         ))}

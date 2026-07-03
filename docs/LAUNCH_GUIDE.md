@@ -89,6 +89,18 @@ Best for non-developers. No command line at all.
 
 Now the code is on GitHub. To get live sites, connect that repo to a host.
 
+### GitHub Pages preview from this repo
+
+If repo settings use **Pages → Source: GitHub Actions**, this repo's workflow deploys a preview automatically after every push to `main`.
+
+Open the Actions tab, wait for **Deploy GitHub Pages Preview** to finish, then open:
+
+```text
+https://monaghanscuisine-cell.github.io/catering-domain-network/
+```
+
+That preview page links to all ten site builds. It is great for reviewing the work from GitHub. For real SEO/domain launch, use the Cloudflare Pages path below so each exact-match domain gets its own root deployment.
+
 ### The one thing to understand about "10 sites, 10 domains"
 
 This one repo builds all 10 sites, each meant to have its **own domain**. How that maps to hosting:

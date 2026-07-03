@@ -1,5 +1,6 @@
 import { ArrowRight, CalendarCheck, Check, GlassWater, Utensils } from "lucide-react";
 import { Link } from "react-router-dom";
+import { assetPath } from "../lib/env.js";
 import { useSite } from "../site-context.jsx";
 
 /**
@@ -49,7 +50,7 @@ function HeroMedia({ hero, variant }) {
     // Image is the backdrop; rendered as a positioned layer.
     return (
       <div className="hero-backdrop" aria-hidden="true">
-        <img src={main.src} alt="" loading="eager" />
+        <img src={assetPath(main.src)} alt="" loading="eager" />
         <div className="hero-scrim" />
       </div>
     );
@@ -59,7 +60,13 @@ function HeroMedia({ hero, variant }) {
     return (
       <div className="hero-media" aria-label="Event imagery">
         {hero.images.map((image, index) => (
-          <img key={image.src} className={`hero-tile tile-${index + 1}`} src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} />
+          <img
+            key={image.src}
+            className={`hero-tile tile-${index + 1}`}
+            src={assetPath(image.src)}
+            alt={image.alt}
+            loading={index === 0 ? "eager" : "lazy"}
+          />
         ))}
       </div>
     );
@@ -68,8 +75,8 @@ function HeroMedia({ hero, variant }) {
   if (variant === "centered") {
     return (
       <div className="hero-media" aria-label="Event imagery">
-        <img className="hero-image-main" src={main.src} alt={main.alt} loading="eager" />
-        {side ? <img className="hero-image-side" src={side.src} alt={side.alt} loading="lazy" /> : null}
+        <img className="hero-image-main" src={assetPath(main.src)} alt={main.alt} loading="eager" />
+        {side ? <img className="hero-image-side" src={assetPath(side.src)} alt={side.alt} loading="lazy" /> : null}
       </div>
     );
   }
@@ -77,9 +84,9 @@ function HeroMedia({ hero, variant }) {
   // split, split-reverse, colorblock, frame
   return (
     <div className="hero-media" aria-label="Event imagery">
-      <img className="hero-image-main" src={main.src} alt={main.alt} loading="eager" />
-      {side ? <img className="hero-image-side" src={side.src} alt={side.alt} loading="lazy" /> : null}
-      {third ? <img className="hero-image-third" src={third.src} alt={third.alt} loading="lazy" /> : null}
+      <img className="hero-image-main" src={assetPath(main.src)} alt={main.alt} loading="eager" />
+      {side ? <img className="hero-image-side" src={assetPath(side.src)} alt={side.alt} loading="lazy" /> : null}
+      {third ? <img className="hero-image-third" src={assetPath(third.src)} alt={third.alt} loading="lazy" /> : null}
       {hero.planCard ? <PlanCard card={hero.planCard} /> : null}
     </div>
   );
